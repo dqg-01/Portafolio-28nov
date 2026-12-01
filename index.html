@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio personal: mi historia, trayectoria, intereses y formas de contacto.">
+  <title>Mi Portafolio | Mi historia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Mi<span class="brand-accent">Portafolio</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+        <a href="#trayectoria" class="nav-link">Trayectoria</a>
+        <a href="#intereses" class="nav-link">Intereses</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">
+          <span id="themeIcon">☀️</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio">
+      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="badge">👋 Encantado de que estés aquí</span>
+          <h1>Hola, soy <span class="gradient-text">Daniel</span></h1>
+          <h2 class="hero-role">Soy <span id="typewriter" class="typed-text">Aprendiz permanente</span><span class="cursor" aria-hidden="true"></span></h2>
+          <p class="hero-description">
+            Me gusta descubrir, hacer música y compartir. Aquí encontrarás un poquito sobre quién soy,
+            mi vida y las cosas que disfruto hacer.
+          </p>
+          <div class="hero-actions">
+            <a href="#trayectoria" class="btn btn-primary">Conoce más sobre mí</a>
+            <a href="#contacto" class="btn btn-outline">Escríbeme</a>
+          </div>
+          <div class="hero-socials" aria-label="Mis redes sociales">
+            <a href="#" class="social-link" aria-label="Instagram" title="Instagram">IG</a>
+            <a href="#" class="social-link" aria-label="Facebook" title="Facebook">FB</a>
+            <a href="#" class="social-link" aria-label="YouTube" title="YouTube">YT</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-ring">
+            <div class="avatar">
+              <span>TN</span>
+            </div>
+          </div>
+          <div class="visual-card visual-card--top">
+            <span class="visual-card-icon">🌱</span>
+            <div><strong>∞</strong><small>Parchado</small></div>
+          </div>
+          <div class="visual-card visual-card--bottom">
+            <span class="visual-card-icon">🎯</span>
+            <div><strong>100%</strong><small>Original</small></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#sobre-mi" class="scroll-hint" aria-label="Desplazarse a sobre mí">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">01 / Sobre mí</span>
+          <h2>Un poco sobre <span class="gradient-text">mí</span></h2>
+          <p>Soy una persona amistosa, curiosa y con ganas de seguir aprendiendo cosas nuevas todos los días.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-text reveal">
+            <h3>Mi historia</h3>
+            <p>
+              Nací en La ceja y desde siempre me ha gustado observar, preguntar y probar
+              cosas nuevas. Me muevo entre lo creativo y lo práctico, como cuando de pequeño disfrutaba jugar con LEGO y disfruto tanto de una
+              conversación de horas como de algún reto que me saque de la zona de confort.
+            </p>
+            <p>
+              En mi tiempo libre juego videojuegos, toco la trompeta, también la guitarra y disfruto conversar con mis amigos.
+              Además de siempre mantener un buen semblante =D
+            </p>
+            <p>
+              Si pudiera resumirme en tres palabras: curioso, constante y agradecido. Me gusta
+              aprender de todo y de todos, disfruto los pequeños rituales y no tengo miedo de
+              cambiar de opinión.
+            </p>
+          </article>
+
+          <article class="card traits-card reveal">
+            <h3>Lo que me define</h3>
+            <div class="skill">
+              <div class="skill-info"><span>Curiosidad (Siempre preguntando)</span><span>90%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--level: 90%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-info"><span>Creatividad (Algunas veces rara)</span><span>70%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--level: 70%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-info"><span>Escucha (Si no me agarra el sueño)</span><span>80%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--level: 80%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-info"><span>Constancia (Algunas veces)</span><span>75%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--level: 75%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-info"><span>Pereza (No puede faltar :v)</span><span>33%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="--level: 33%"></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TRAYECTORIA ========== -->
+    <section class="section section-alt" id="trayectoria">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">02 / Trayectoria</span>
+          <h2>Mi <span class="gradient-text">recorrido</span></h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">🌱</div>
+            <div class="card timeline-content">
+              <span class="timeline-year">Mi infancia</span>
+              <h3>Iniciando el camino</h3>
+              <p>Esos años en que todo era una pregunta: "Qué?", para que luego esa pregunta cada día me trajera un descubrimiento.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">🎒</div>
+            <div class="card timeline-content">
+              <span class="timeline-year">El colegio</span>
+              <h3>Aprendiendo a vivir</h3>
+              <p>Amistades que aún conservo, profesores que me inspiraron y motivaban y las primeras veces que empezaba a descubrir realmente el mundo.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">🎓</div>
+            <div class="card timeline-content">
+              <span class="timeline-year">Formación</span>
+              <h3>¿Qué elegí para mi vida?</h3>
+              <p>Siempre me ha gustado la música, desde pequeño la llevo conmigo hasta el día de hoy, aunque claro, también me gusta aprender otras cosas como las matemáticas.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">🚀</div>
+            <div class="card timeline-content">
+              <span class="timeline-year">Actualidad</span>
+              <h3>En proceso</h3>
+              <p>Hoy sigo construyendo una vida a mi manera, con calma, muchos proyectos pendientes, mucha visión e ilusión.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== INTERESES ========== -->
+    <section class="section" id="intereses">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">03 / Intereses</span>
+          <h2>¿Qué me <span class="gradient-text">interesa?</span></h2>
+          <p>Esas pequeñas cosas que le dan sazón a mis días.</p>
+        </div>
+
+        <div class="interests-grid">
+          <article class="card interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">🎮</span>
+            <h3>Videojuegos</h3>
+            <p>Ese entretenimiento que me llama a diario.</p>
+          </article>
+
+          <article class="card interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">✈️</span>
+            <h3>Viajes</h3>
+            <p>Perderme en lugares que no conozco, preferiblemente una montaña en la nada.</p>
+          </article>
+
+          <article class="card interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">🎧</span>
+            <h3>Música</h3>
+            <p>La que me acompaña siempre en cada momento.</p>
+          </article>
+
+          <article class="card interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">🤝</span>
+            <h3>Amistades</h3>
+            <p>Salidas progaramadas de un minuto a otro pero que siempre son el plan perfecto.</p>
+          </article>
+
+          <article class="card interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">🌿</span>
+            <h3>Naturaleza</h3>
+            <p>Caminar en la montaña y volver cansado pero con la mente clara.</p>
+          </article>
+
+          <article class="card interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">🎺</span>
+            <h3>Instrumentos</h3>
+            <p>La curiosidad por querer aprender a tocar uno nuevo cada día.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section class="section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="section-label">04 / Contacto</span>
+          <h2>¿Hablamos <span class="gradient-text">un rato?</span></h2>
+          <p>Si quieres contarme algo, hacer una pregunta o simplemente decir hola, escríbeme y con gusto te responderé.</p>
+          <ul class="contact-list">
+            <li><span>✉️</span> danquirama2010@gmail.com</li>
+            <li><span>📍</span> La Unión, Antioquia.</li>
+            <li><span>🕒</span> En cualquier momento que lo amerite =D </li>
+          </ul>
+        </div>
+
+        <form class="card contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntame algo..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mi Portafolio. Hecho con HTML, CSS, JavaScript y SweetAlert2.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Volver al inicio" title="Volver al inicio">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="script.js"></script>
+</body>
+</html>
